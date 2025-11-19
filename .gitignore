@@ -1,0 +1,48 @@
+# Flutter 빌드 속도 측정 프로젝트 - .gitignore
+
+# Flutter 빌드 산출물
+benchmark_app/.dart_tool/
+benchmark_app/build/
+benchmark_app/.flutter-plugins
+benchmark_app/.flutter-plugins-dependencies
+
+# IDE
+benchmark_app/.idea/
+benchmark_app/.vscode/
+benchmark_app/*.iml
+*.swp
+*.swo
+*~
+
+# 측정 결과 (각 PC에서 생성되므로 제외)
+benchmark_app/build_results/
+
+# 플랫폼별 빌드 파일
+benchmark_app/ios/Pods/
+benchmark_app/ios/.symlinks/
+benchmark_app/ios/Flutter/Flutter.framework
+benchmark_app/ios/Flutter/Flutter.podspec
+
+benchmark_app/android/.gradle/
+benchmark_app/android/app/build/
+benchmark_app/android/captures/
+benchmark_app/android/local.properties
+benchmark_app/android/gradle/wrapper/gradle-wrapper.jar
+
+benchmark_app/macos/Flutter/ephemeral/
+benchmark_app/linux/flutter/ephemeral/
+benchmark_app/windows/flutter/ephemeral/
+
+# Web
+benchmark_app/web/flutter_service_worker.js
+
+# 압축 파일 (GitHub Release에서 자동 생성)
+*.tar.gz
+*.zip
+
+# macOS
+.DS_Store
+
+# 임시 파일
+*.log
+*.tmp
